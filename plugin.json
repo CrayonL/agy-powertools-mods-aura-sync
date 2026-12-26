@@ -1,0 +1,9 @@
+{
+  "name": "agy-powertools-mods-aura-sync",
+  "displayName": "Aura Sync for Powertools",
+  "version": "1.1.0",
+  "author": "CrayonL",
+  "repository": "https://github.com/CrayonL/agy-powertools-mods-aura-sync",
+  "description": "Antigravity 伴生插件：支持 agy-powertools 流光与华硕 Aura Sync 键盘/外设双向实时光效同步（无黑框 Sidecar + 左侧栏常驻美化设置面板）。",
+  "logo": "assets/logo.svg"
+}

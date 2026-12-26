@@ -1,0 +1,11 @@
+# 预编译二进制产物（首次运行或 install.ps1 自动从源码编译）
+sidecars/aura_sync/bin/
+*.exe
+*.pdb
+
+# 临时与系统文件
+*.tmp
+*.log
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "env": {
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "Aura Sync",
+  "description": "将 agy-powertools 流光与额度状态实时同步到华硕 Aura Sync RGB 键盘与外设。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Aura Sync",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Aura Sync"
+      }
+    ]
+  }
+}
